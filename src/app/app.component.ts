@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-root',
@@ -7,4 +8,15 @@ import { Component } from '@angular/core';
 })
 export class AppComponent {
   title = 'FirstApp';
+
+  constructor(private router:Router){}
+  b:boolean = false
+  ngOnInit(): void {
+    this.router.events.subscribe(() => {
+      this.b = this.router.url.includes('/login')  // includes retourne true or false
+    });
+    
+
+  }
+
 }

@@ -1,0 +1,58 @@
+<div class="stats-container">
+  <mat-card class="stat-card">
+    <mat-card-title>Nb Members</mat-card-title>
+    <mat-card-subtitle>{{ NbMembers }}</mat-card-subtitle>
+  </mat-card>
+
+  <mat-card class="stat-card">
+    <mat-card-title>Nb Events</mat-card-title>
+    <mat-card-subtitle>{{ NbEvents }}</mat-card-subtitle>
+  </mat-card>
+
+  <mat-card class="stat-card">
+    <mat-card-title>Nb Tools</mat-card-title>
+    <mat-card-subtitle>{{ NbTools }}</mat-card-subtitle>
+  </mat-card>
+
+  <mat-card class="stat-card">
+    <mat-card-title>Nb Articles</mat-card-title>
+    <mat-card-subtitle>{{ NbArticles }}</mat-card-subtitle>
+  </mat-card>
+</div>
+
+<div class="chart-container">
+  <div class="chart-wrapper">
+    <canvas
+      baseChart
+      [type]="'line'"
+      [datasets]="chartDataLine"
+      [labels]="chartLabelsLine"
+      [options]="chartOptions"
+    >
+    </canvas>
+  </div>
+
+  <div class="chart-wrapper">
+    <canvas
+      baseChart
+      [type]="'pie'"
+      [datasets]="chartDataPie"
+      [labels]="chartLabelsPie"
+      [options]="chartOptions"
+    >
+    </canvas>
+    <!--dataset = axe des y / labels = axe des x-->
+  </div>
+
+  <div class="chart-wrapper">
+    <h3>Répartition des Outils</h3>
+    <canvas
+      baseChart
+      [type]="'doughnut'"
+      [datasets]="chartDataDonut"
+      [labels]="chartLabelsDonut"
+      [options]="chartOptions"
+    >
+    </canvas>
+  </div>
+</div>

@@ -1,0 +1,133 @@
+{
+  "member": [
+    {
+      "id": "12345",
+      "cin": "01234567",
+      "name": "amal",
+      "type": "student",
+      "createdDate": "04/02/2026",
+      "tab_event": [
+        {
+          "titre": "Summer Party",
+          "dateDebut": "2026-04-14T23:00:00.000Z",
+          "dateFin": "2026-04-16T23:00:00.000Z",
+          "lieu": "sfax",
+          "id": "02150"
+        },
+        {
+          "id": "083f",
+          "titre": "bbb",
+          "dateDebut": "2026-04-27T23:00:00.000Z",
+          "dateFin": "2026-04-29T23:00:00.000Z",
+          "lieu": "tunis"
+        }
+      ]
+    },
+    {
+      "cin": "015498252",
+      "name": "ali",
+      "type": "teacher",
+      "createdDate": "04/02/2026",
+      "id": "12346",
+      "tab_event": [
+        {
+          "titre": "Beach Party",
+          "dateDebut": "2026-04-21T23:00:00.000Z",
+          "dateFin": "2026-04-26T23:00:00.000Z",
+          "lieu": "sfax",
+          "id": "01549"
+        }
+      ]
+    },
+    {
+      "cin": "046988562",
+      "name": "salah",
+      "type": "teacher",
+      "createdDate": "04/02/2026",
+      "id": "12347",
+      "tab_event": [
+        {
+          "id": "48a6",
+          "titre": "ss",
+          "dateDebut": "2026-05-18T23:00:00.000Z",
+          "dateFin": "2026-05-22T23:00:00.000Z",
+          "lieu": "sousse"
+        },
+        {
+          "titre": "aaa",
+          "dateDebut": "2026-03-02T23:00:00.000Z",
+          "dateFin": "2026-03-17T23:00:00.000Z",
+          "lieu": "sfax",
+          "id": "aed0"
+        }
+      ]
+    },
+    {
+      "id": "19ae",
+      "cin": "10202",
+      "name": "mounir",
+      "type": "student",
+      "createdDate": "12/10/2026",
+      "tab_event": [
+        {
+          "titre": "Summer Party",
+          "dateDebut": "2026-04-14T23:00:00.000Z",
+          "dateFin": "2026-04-16T23:00:00.000Z",
+          "lieu": "sfax",
+          "id": "02150"
+        },
+        {
+          "id": "083f",
+          "titre": "bbb",
+          "dateDebut": "2026-04-27T23:00:00.000Z",
+          "dateFin": "2026-04-29T23:00:00.000Z",
+          "lieu": "tunis"
+        },
+        {
+          "id": "48a6",
+          "titre": "ss",
+          "dateDebut": "2026-05-18T23:00:00.000Z",
+          "dateFin": "2026-05-22T23:00:00.000Z",
+          "lieu": "sousse"
+        }
+      ]
+    }
+  ],
+  "Event": [
+    {
+      "titre": "Summer Party",
+      "dateDebut": "2026-04-14T23:00:00.000Z",
+      "dateFin": "2026-04-16T23:00:00.000Z",
+      "lieu": "sfax",
+      "id": "02150"
+    },
+    {
+      "titre": "Beach Party",
+      "dateDebut": "2026-04-21T23:00:00.000Z",
+      "dateFin": "2026-04-26T23:00:00.000Z",
+      "lieu": "sfax",
+      "id": "01549"
+    },
+    {
+      "titre": "aaa",
+      "dateDebut": "2026-03-02T23:00:00.000Z",
+      "dateFin": "2026-03-17T23:00:00.000Z",
+      "lieu": "sfax",
+      "id": "aed0"
+    },
+    {
+      "id": "083f",
+      "titre": "bbb",
+      "dateDebut": "2026-04-27T23:00:00.000Z",
+      "dateFin": "2026-04-29T23:00:00.000Z",
+      "lieu": "tunis"
+    },
+    {
+      "titre": "DJ",
+      "dateDebut": "2026-05-18T23:00:00.000Z",
+      "dateFin": "2026-05-22T23:00:00.000Z",
+      "lieu": "sousse",
+      "id": "48a6"
+    }
+  ]
+}

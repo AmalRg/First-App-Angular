@@ -1,0 +1,48 @@
+/* Centre le formulaire sur la page */
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+}
+
+/* Crée l'effet "Carte" manuellement */
+.login-container {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* L'ombre qui fait l'effet carte */
+  width: 100%;
+  max-width: 350px;
+  text-align: center;
+  border: 1px solid #eee;
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-family: sans-serif;
+  color: #333;
+}
+
+/* Force les champs Material à prendre toute la largeur */
+mat-form-field {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+/* Style simple pour le bouton */
+.login-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #3f51b5; /* Couleur indigo par défaut d'Angular */
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.login-button:hover {
+  background-color: #303f9f;
+}

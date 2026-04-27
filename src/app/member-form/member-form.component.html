@@ -1,0 +1,30 @@
+<p>member-form works!</p>
+
+<form [formGroup]="form" (ngSubmit)="sub()">    <!--ngSubmit se lance desque je clique sur le bouton-->
+  <p>
+    <mat-form-field appearance="fill">
+      <mat-label>CIN</mat-label>
+      <input matInput placeholder="CIN" formControlName="cin"/>    <!--formControlName relie entre la valeur et le champs-->
+    </mat-form-field>
+  </p>
+  <p>
+    <mat-form-field appearance="fill">
+      <mat-label>Name</mat-label>
+      <input matInput placeholder="Name" formControlName="name"/>
+    </mat-form-field>
+  </p>
+  <p>
+    <mat-form-field appearance="fill">
+      <mat-label>Type</mat-label>
+      <input matInput placeholder="Type" formControlName="type"/>
+    </mat-form-field>
+  </p>
+  <p>
+    <mat-form-field appearance="fill">
+      <mat-label>CreatedDate</mat-label>
+      <input matInput placeholder="CreatedDate" formControlName="createdDate"/>
+    </mat-form-field>
+  </p>
+
+  <button type="submit">Submit</button>
+</form>

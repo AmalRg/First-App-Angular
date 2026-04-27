@@ -1,0 +1,21 @@
+import { Component } from '@angular/core';
+import { Router } from '@angular/router';
+import { AuthService } from 'src/Services/auth.service';
+
+@Component({
+  selector: 'app-template',
+  templateUrl: './template.component.html',
+  styleUrls: ['./template.component.css']
+})
+export class TemplateComponent {
+  constructor(private AS: AuthService, private router: Router) {}
+  // logout
+  logout() {
+    this.AS.signOut().then(() => {
+      this.router.navigate(['']);
+    }).catch((error) => {
+      console.error("Erreur lors de la déconnexion :", error);
+    });
+  }
+
+}
